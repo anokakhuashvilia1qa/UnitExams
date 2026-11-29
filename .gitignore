@@ -1,0 +1,17 @@
+﻿
+# Build output
+bin/
+obj/
+
+# Allure generated results
+allure-results/
+allure-report/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Logs
+Log/
+*.log
