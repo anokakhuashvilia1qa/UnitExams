@@ -20,7 +20,7 @@ namespace Unit3TestCases.Pages
         [AllureStep("Choose From The Dropdown")]
         public string ChooseFromDropdownField()
         {
-            dropdownField.SelectByText("Option 2");
+            dropdownField.SelectByText("Option 1");
             return dropdownField.SelectedText;
         }
     }
