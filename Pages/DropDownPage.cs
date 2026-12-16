@@ -17,10 +17,11 @@ namespace Unit3TestCases.Pages
         }
         private IComboBox dropdownField =>
             ElementFactory.GetComboBox(By.Id("dropdown"), "Dropdown Field");
+
         [AllureStep("Choose From The Dropdown")]
         public string ChooseFromDropdownField()
         {
-            dropdownField.SelectByText("Option 2");
+            dropdownField.SelectByText("Option 1");
             return dropdownField.SelectedText;
         }
     }
